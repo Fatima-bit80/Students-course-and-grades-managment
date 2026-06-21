@@ -1,0 +1,12 @@
+﻿
+.horizontal-container {
+    display: flex;
+    flex-direction: row;
+    gap: 10px; /* space between items */
+}
+
+.Label {
+    background-color: #f0f0f0; /* Light grey background */
+    font-size: 20px; /* Big font */
+    font-weight: bold;
+}
